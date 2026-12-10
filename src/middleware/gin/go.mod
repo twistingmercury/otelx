@@ -1,6 +1,6 @@
 module github.com/twistingmercury/otelx/src/middleware/gin/v2
 
-go 1.27.2
+go 1.27.5
 
 require (
 	github.com/gin-gonic/gin v1.12.0

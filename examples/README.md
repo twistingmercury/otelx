@@ -20,7 +20,7 @@ Both examples provide:
 
 ## Prerequisites
 
-- Go 1.27.2+
+- Go 1.27.5+
 - Docker and Docker Compose (for full observability stack)
 
 ## Running an Example

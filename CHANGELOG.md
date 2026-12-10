@@ -9,6 +9,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Updated the library, middleware and example modules to Go 1.27.5, along with
+  the verify image (`golang-tooling:go1.27.5`) and the example Dockerfiles.
+  This picks up the `net/http` fix for GO-2026-6859
+- Updated OpenTelemetry to 1.48.0 (Prometheus exporter 0.70.0) and gRPC to
+  1.85.0, and moved to semantic conventions 1.45.0 to match. Without that,
+  `Initialize` fails with `conflicting Schema URL`
+
 ### Fixed
 
 - A whitespace-only `OTEL_SERVICE_NAME` no longer satisfies the service name
