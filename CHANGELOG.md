@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [src/v2.0.1] - 2026-12-10
+
 ### Changed
 
 - Updated the library, middleware and example modules to Go 1.27.5, along with
@@ -167,7 +169,8 @@ middleware moved to its own module,
 
 <!-- markdownlint-enable MD024 -->
 
-[Unreleased]: https://github.com/twistingmercury/otelx/compare/src/v2.0.0...HEAD
+[Unreleased]: https://github.com/twistingmercury/otelx/compare/src/v2.0.1...HEAD
+[src/v2.0.1]: https://github.com/twistingmercury/otelx/compare/src/v2.0.0...src/v2.0.1
 [src/v2.0.0]: https://github.com/twistingmercury/otelx/compare/v2.0.0...src/v2.0.0
 [2.0.0]: https://github.com/twistingmercury/otelx/compare/v1.0.2...v2.0.0
 [1.0.2]: https://github.com/twistingmercury/otelx/releases/tag/v1.0.2
