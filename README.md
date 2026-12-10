@@ -206,6 +206,13 @@ git tag src/middleware/gin/v2.0.0
 git push origin src/v2.0.0 src/middleware/gin/v2.0.0
 ```
 
+## Full disclosure
+
+I started this project before agentic coding was a thing, so its roots are
+hand-coded. I have since transitioned to using
+[Claude Code](https://claude.com/claude-code) to maintain it. I also rely
+heavily on my tool [milhouse](https://github.com/twistingmercury/milhouse).
+
 ## License
 
 MIT License. See [LICENSE](LICENSE) for details.
