@@ -2,7 +2,7 @@ go 1.27.5
 
 use (
 	.
-	./middleware/gin
-	../examples/gingonic-simple
 	../examples/gingonic-decorator
+	../examples/gingonic-simple
+	./middleware/gin
 )
